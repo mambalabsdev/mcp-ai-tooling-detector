@@ -1,0 +1,46 @@
+{
+  "name": "mamba-ai-tooling-detector",
+  "displayName": "AI Tooling Detector",
+  "version": "1.4.1",
+  "description": "MCP server for the Mamba Labs AI Tooling Detector actor on Apify. Give it a company domain and it returns whether the company only declares AI, actually deploys AI tooling on its site, or charges money for AI, with the evidence behind the verdict as flat Clay-ready JSON.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ai-tooling-detector",
+  "repository": "https://github.com/mambalabsdev/mcp-ai-tooling-detector",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-detection",
+    "ai-maturity",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/ai-tooling-detector",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-ai-tooling-detector/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-ai-tooling-detector": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ai-tooling-detector@1.4.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
