@@ -33,6 +33,8 @@ The tier has four levels and each one needs its own class of evidence:
 | `none` | No signal fired | Nothing |
 | `max_charge_usd` | number | Optional cost cap in USD for this run. The actor stops before an item that could take its charges past this amount. |
 
+Each row also carries `ai_crawler_stance` (`blocks_ai_crawlers`, `mixed`, `allows_named`, or `no_ai_rules`) and the named AI crawlers the site blocks in `robots.txt`.
+
 A domain sitting behind a bot challenge comes back with `blocked: true` at low confidence rather than as a confident no, so a challenged site is never mistaken for a company with no AI.
 
 All of the work runs on Apify. This package is a thin client that routes the tool call to the actor and hands back the result.
