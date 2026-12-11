@@ -6,6 +6,8 @@
 
 An MCP server that exposes the Mamba Labs AI Tooling Detector as a single tool. Install one package and give your MCP client a way to ask, for any company domain, whether that company only talks about AI, actually runs AI tooling on its site, or charges money for AI. It wraps the Mamba Labs actor on Apify and returns Clay-ready flat JSON.
 
+![AI Tooling Detector output sample](docs/screenshots/ai-tooling-detector.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
